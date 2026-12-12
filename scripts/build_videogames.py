@@ -33,12 +33,12 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from apply_created_art import apply_note, apply_to_records
+import fallbacks
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OWNED = Path(os.environ.get("STEAM_OWNED", ROOT / "raw" / "steam" / "owned_games.json"))
 CACHE_DIR = ROOT / "work" / "steam" / "appdetails"
 OUT_JSON = ROOT / "data" / "videogames.json"
-OUT_JS = ROOT / "js" / "videogames-data.js"
 STEAM_ID = "76561197970277783"
 ET = ZoneInfo("America/New_York")
 
@@ -290,13 +290,7 @@ def main():
     }
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
     OUT_JSON.write_text(json.dumps(payload, indent=1, ensure_ascii=False) + "\n")
-    OUT_JS.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JS.write_text(
-        "/* Fallback copy of data/videogames.json for file:// viewing. Regenerate when data changes. */\n"
-        "window.VIDEOGAMES_DATA="
-        + json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
-        + ";\n"
-    )
+    fallbacks.write_videogames_js(payload)
     s = payload["stats"]
     print(
         f"wrote {len(records)} video games "
