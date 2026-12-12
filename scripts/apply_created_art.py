@@ -15,11 +15,11 @@ from __future__ import annotations
 import json
 import sys
 from pathlib import Path
+import fallbacks
 
 ROOT = Path(__file__).resolve().parents[1]
 MAP_PATH = Path(__file__).resolve().parent / "created_art.json"
 OUT_JSON = ROOT / "data" / "videogames.json"
-OUT_JS = ROOT / "js" / "videogames-data.js"
 
 NOTE_SENTENCE = (
     "When no official cover could be found, the card uses original title art "
@@ -77,12 +77,7 @@ def apply_note(note: str) -> str:
 
 def write_payload(payload):
     OUT_JSON.write_text(json.dumps(payload, indent=1, ensure_ascii=False) + "\n")
-    OUT_JS.write_text(
-        "/* Fallback copy of data/videogames.json for file:// viewing. Regenerate when data changes. */\n"
-        "window.VIDEOGAMES_DATA="
-        + json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
-        + ";\n"
-    )
+    fallbacks.write_videogames_js(payload)
 
 
 def main():

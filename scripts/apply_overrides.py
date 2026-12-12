@@ -1,4 +1,4 @@
-"""Apply scripts/edition_overrides.json to data/games.json (idempotent) and regenerate js/games-data.js."""
+"""Apply scripts/edition_overrides.json to data/games.json (idempotent) and regenerate js/games-data.js (through scripts/fallbacks.py)."""
 import json
 from pathlib import Path
 B=str(Path(__file__).resolve().parent.parent)
@@ -12,6 +12,6 @@ def walk(items):
         walk(x.get('expansions') or [])
 walk(g)
 json.dump(g,open(B+"/data/games.json","w"),indent=1,ensure_ascii=False)
-m=json.load(open(B+"/data/coverage.json"))
-open(B+"/js/games-data.js","w").write("/* Fallback copy of data/games.json for file:// viewing. Regenerate when data changes. */\nwindow.GAMES_DATA="+json.dumps(g,ensure_ascii=False,separators=(',',':'))+";\nwindow.GAMES_META="+json.dumps({'stats':{'generated':m['stats']['generated']}})+";\n")
+import fallbacks
+fallbacks.write_games_js(g)
 print("applied",len(ov),"overrides")
