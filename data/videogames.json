@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-10T21:42-05:00",
+ "generated": "2026-12-29T10:39-05:00",
  "source": "Steam GetOwnedGames for profile LordScorpy (SteamID 76561197970277783); Nintendo Switch library transcribed from Shea's Switch 2 Virtual Game Cards and physical cartridge photos, with official titles, art, years, and store pages from Nintendo.com when a matching product page was found.",
  "note": "PC box art is hotlinked from Steam's public CDN, with header and capsule fallbacks. Switch box art is hotlinked from Nintendo's official store CDN (assets.nintendo.com) when a matching product page was found. When no official cover could be found, the card uses original title art credited as Art by Scorpy, not official box art. Store links are included only when the Nintendo.com page was verified. switchFamily is set only when the platform can be verified: switch2 (Switch 2 exclusive), switch2-edition, or switch1 (a Switch 1 game playing on Switch 2). The Legend of Zelda: Ocarina of Time was added at Shea's request; it is not on the VGC screens.",
  "stats": {
-  "generated": "2026-11-10T21:42-05:00",
+  "generated": "2026-12-29T10:39-05:00",
   "total": 450,
   "pc": 311,
   "switch2": 139,
-  "switchDigital": 112,
+  "switchDigital": 111,
   "switchPhysical": 22,
-  "switchBoth": 5,
+  "switchBoth": 6,
   "switchFamilySwitch2": 6,
   "played": 168,
   "neverPlayed": 143,
@@ -13537,7 +13537,7 @@
     "capsule": null
    },
    "storeUrl": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
-   "format": "Digital",
+   "format": "Both",
    "switchFamily": "switch2"
   },
   {

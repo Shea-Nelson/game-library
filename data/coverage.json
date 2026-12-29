@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generated": "2026-11-18T06:41-05:00",
-  "baseGames": 109,
+  "generated": "2026-12-29T10:43-05:00",
+  "baseGames": 112,
   "expansionsNested": 5,
-  "totalOwnedEntries": 114,
-  "boxArtLocal": 109,
-  "manualPublisher": 36,
-  "manualPublisherUnverified": 4,
+  "totalOwnedEntries": 117,
+  "boxArtLocal": 112,
+  "manualPublisher": 39,
+  "manualPublisherUnverified": 5,
   "manualBggFile": 34,
   "manualBggFilesPageOnly": 39,
   "errataAny": 11,
@@ -16,11 +16,11 @@
   "variantsForumWithThreads": 86,
   "curatedHouseRules": 45,
   "curatedHouseRuleCount": 70,
-  "video": 102,
-  "videoPreferredChannel": 33,
-  "videoPublisherChannel": 26,
-  "bestPlayers": 104,
-  "weight": 107
+  "video": 105,
+  "videoPreferredChannel": 34,
+  "videoPublisherChannel": 27,
+  "bestPlayers": 106,
+  "weight": 109
  },
  "gaps": {
   "noVideo": [
@@ -77,10 +77,12 @@
    "Casting Shadows (Hosted on the Unstable Games Wiki. Publisher site blocked our automated check (HTTP 403); link not confirmed.)",
    "Cosmic Encounter (Publisher site blocked our automated check (HTTP 503); link not confirmed.)",
    "Patchwork (Publisher site blocked our automated check (HTTP 403); link not confirmed.)",
-   "Star Wars: The Deckbuilding Game (Publisher site blocked our automated check (HTTP 503); link not confirmed.)"
+   "Star Wars: The Deckbuilding Game (Publisher site blocked our automated check (HTTP 503); link not confirmed.)",
+   "Take Time (Libellud's resources page for Take Time lists the rules booklet. Publisher site blocked our automated check (HTTP 403); link not confirmed.)"
   ],
-  "noErrata": 98,
+  "noErrata": 101,
   "noBestPlayerPoll": [
+   "Berry Cherry Parrot Punch",
    "Giant UNO",
    "Mine Mine Mine",
    "Mystery Train",
@@ -88,6 +90,7 @@
    "UNO Party!"
   ],
   "noWeight": [
+   "Berry Cherry Parrot Punch",
    "Mine Mine Mine",
    "Sea Salt & Paper: Includes Expansions Extra Salt & Extra Pepper"
   ],

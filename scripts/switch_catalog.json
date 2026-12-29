@@ -1207,14 +1207,14 @@
     {
       "id": "nsw-oot",
       "name": "The Legend of Zelda: Ocarina of Time",
-      "format": "Digital",
+      "format": "Both",
       "type": "game",
       "switchFamily": "switch2",
       "storeSlugs": [
         "the-legend-of-zelda-ocarina-of-time-switch-2"
       ],
       "storeUrl": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
-      "notes": "Switch 2 exclusive remake. Not visible on the Virtual Game Cards screens; added at Shea's request after official-title verification."
+      "notes": "Switch 2 exclusive remake. Not visible on the Virtual Game Cards screens; added at Shea's request after official-title verification. Shea received a physical Switch 2 copy for Christmas 2026."
     },
     {
       "id": "nsw-mario-rabbids-kingdom-battle",
