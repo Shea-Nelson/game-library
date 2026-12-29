@@ -736,8 +736,8 @@
     const L = g.links || {};
     const t = timeText(g);
     const statsDl = [
-      [playersText(g), "players"], [g.bestPlayers || "—", "best at"], [t || "—", "play time"],
-      [g.weight ? g.weight.toFixed(2) : "—", "weight / 5"], [g.minAge ? g.minAge + "+" : "—", "age"], [g.bggRating ? g.bggRating.toFixed(1) : "—", "BGG rating"],
+      [playersText(g), "players"], [g.bestPlayers || (g.unverifiedInfo ? "Not verified" : "—"), "best at"], [t || "—", "play time"],
+      [g.weight ? g.weight.toFixed(2) : (g.unverifiedInfo ? "Not verified" : "—"), "weight / 5"], [g.minAge ? g.minAge + "+" : "—", "age"], [g.bggRating ? g.bggRating.toFixed(1) : "—", "BGG rating"],
     ].map(([v, l]) => `<div><dt>${l}</dt><dd>${esc(v)}</dd></div>`).join("");
     const anyBgg = [L.manual, ...(L.errata || []), ...(L.guides || [])].some((l) => l && isBgg(l.url));
     const errata = (L.errata || []).map((e) => linkRow("Errata / FAQ", e, ` <span class="badge ${e.official ? "badge--ok" : "badge--comm"}">${e.official ? "Official" : "Community"}</span>`)).join("");
@@ -753,7 +753,7 @@
         <button type="button" class="d-close" aria-label="Close details">${ICON.close}</button>
         <img src="${esc(g.image.local || g.image.remote)}" alt="Box art for ${esc(g.name)}" decoding="async">
         <div>
-          <p class="d-kicker">${g.year || ""}${g.publisher ? " · " + esc(g.publisher) : ""}</p>
+          <p class="d-kicker">${g.year || (g.unverifiedInfo ? "Year: Not verified" : "")}${g.publisher ? " · " + esc(g.publisher) : ""}</p>
           <h2 class="d-title" id="dTitle">${esc(g.name)}</h2>
           <p class="d-sub">${g.edition ? esc(g.edition) : ""}${g.designers && g.designers.length ? (g.edition ? " · " : "") + "by " + esc(g.designers.join(", ")) : ""}</p>
           <dl class="d-stats">${statsDl}</dl>
@@ -764,6 +764,7 @@
           ${g.shortDescription ? `<p class="d-desc">${esc(g.shortDescription)}</p>` : ""}
           <div class="chipline">${(g.categories || []).map((c) => `<span class="tag">${esc(c)}</span>`).join("")}</div>
           <p class="note" style="margin:10px 0 0">Mechanics: ${esc((g.mechanics || []).join(", ") || "—")}</p>
+          ${g.unverifiedInfo ? `<p class="note"><span class="badge badge--warn">Not verified</span> ${esc(g.unverifiedInfo)}</p>` : ""}
         </section>
         ${g.video ? `<section class="d-sec"><h3>How to play</h3>${videoBlock(g.video)}</section>` : `<section class="d-sec"><h3>How to play</h3><p class="d-desc">${esc(g.videoMissingReason || "No how-to-play video found yet.")}</p></section>`}
         <section class="d-sec"><h3>Rules &amp; resources</h3>

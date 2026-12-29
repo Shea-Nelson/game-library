@@ -767,6 +767,86 @@
   "maxPlayersWithExpansions": 10
  },
  {
+  "bggId": 478265,
+  "bggUrl": "https://boardgamegeek.com/boardgame/478265/berry-cherry-parrot-punch",
+  "name": "Berry Cherry Parrot Punch",
+  "bggName": "Berry Cherry Parrot Punch",
+  "edition": null,
+  "year": null,
+  "image": {
+   "local": "img/478265.jpg",
+   "remote": "https://cf.geekdo-images.com/N7qJ_UnC4Z1AOs3iR_pq3w__itemrep/img/Nb72UDGFLcfisVJDJ7OyNirmwNY=/fit-in/246x300/filters:strip_icc()/pic9783236.png",
+   "thumb": "https://cf.geekdo-images.com/N7qJ_UnC4Z1AOs3iR_pq3w__small/img/2qIs3kA5vsSh1uD-PNIUPmWr70o=/fit-in/200x150/filters:strip_icc()/pic9783236.png"
+  },
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "bestPlayers": null,
+  "recommendedPlayers": null,
+  "playerPollVotes": 0,
+  "minPlayTime": 10,
+  "maxPlayTime": 10,
+  "minAge": 8,
+  "communityAge": "(no votes)",
+  "weight": null,
+  "weightVotes": null,
+  "bggRating": 4.7,
+  "bggRank": null,
+  "categories": [
+   "Action / Dexterity",
+   "Card Game",
+   "Party Game"
+  ],
+  "mechanics": [
+   "Pattern Recognition",
+   "Real-Time"
+  ],
+  "designers": [],
+  "publisher": "Exploding Kittens",
+  "shortDescription": "A fast-paced party card game. Players flip cards and shout matching colors or objects, remembering the cards in the discard pile.",
+  "publisherSite": {
+   "url": "https://www.explodingkittens.com/products/berry-cherry-parrot-punch",
+   "title": "Berry Cherry Parrot Punch official page",
+   "source": "publisher",
+   "verified": null,
+   "note": "Official Exploding Kittens product page."
+  },
+  "links": {
+   "manual": {
+    "url": "https://cdn.shopify.com/s/files/1/0345/9180/1483/files/BCPP-CORE_Instructions_15JAN2026_Web.pdf?v=1784578908",
+    "title": "Berry Cherry Parrot Punch instructions (Exploding Kittens)",
+    "source": "publisher",
+    "verified": true
+   },
+   "filesPage": "https://boardgamegeek.com/boardgame/478265/berry-cherry-parrot-punch/files",
+   "errata": [],
+   "guides": [],
+   "rulesForum": null,
+   "variantsForum": null
+  },
+  "houseRules": [],
+  "rulesMistakes": [],
+  "video": {
+   "youtubeId": "TedgThQC8-4",
+   "url": "https://www.youtube.com/watch?v=TedgThQC8-4",
+   "title": "How to Play: Berry Cherry Parrot Punch",
+   "channel": "Exploding Kittens",
+   "channelUrl": "https://www.youtube.com/@ExplodingKittensInc",
+   "durationSec": null,
+   "channelType": "publisher",
+   "listedOnBGG": false,
+   "verified": true,
+   "titleMatchesGame": true,
+   "kind": "how-to-play"
+  },
+  "videoMissingReason": null,
+  "isExpansion": false,
+  "expansions": [],
+  "relatedOwnedIds": [],
+  "expansionCount": 0,
+  "maxPlayersWithExpansions": 6,
+  "unverifiedInfo": "BoardGameGeek does not list a year, designer, weight, or best player count for this game."
+ },
+ {
   "bggId": 329230,
   "bggUrl": "https://boardgamegeek.com/boardgame/329230/bluffaneer",
   "name": "Bluffaneer",
@@ -6621,6 +6701,81 @@
   "maxPlayersWithExpansions": 16
  },
  {
+  "bggId": 40398,
+  "bggUrl": "https://boardgamegeek.com/boardgame/40398/monopoly-deal-card-game",
+  "name": "Monopoly Deal",
+  "bggName": "Monopoly Deal Card Game",
+  "edition": null,
+  "year": 2008,
+  "image": {
+   "local": "img/40398.jpg",
+   "remote": "https://cf.geekdo-images.com/XACkCb3JL0uvF6xOn0lRSg__itemrep/img/brjpaf4elZcwWCh5qm3CyX5ydPY=/fit-in/246x300/filters:strip_icc()/pic4595026.jpg",
+   "thumb": "https://cf.geekdo-images.com/XACkCb3JL0uvF6xOn0lRSg__small/img/MSoqR2WLqhqV9mkayMmd11sNanY=/fit-in/200x150/filters:strip_icc()/pic4595026.jpg"
+  },
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "bestPlayers": "4",
+  "recommendedPlayers": "2-5",
+  "playerPollVotes": 190,
+  "minPlayTime": 15,
+  "maxPlayTime": 15,
+  "minAge": 8,
+  "communityAge": "8+",
+  "weight": 1.31,
+  "weightVotes": 599,
+  "bggRating": 6.33,
+  "bggRank": 2718,
+  "categories": [
+   "Card Game",
+   "Economic"
+  ],
+  "mechanics": [
+   "Hand Management",
+   "Set Collection",
+   "Take That"
+  ],
+  "designers": [
+   "Katharine Chapman"
+  ],
+  "publisher": "Hasbro",
+  "shortDescription": "A fast property card game. Players collect property sets, charge rent, and use action cards to take cards from others; the first to collect three full property sets of different colors wins.",
+  "publisherSite": null,
+  "links": {
+   "manual": {
+    "url": "https://instructions.hasbro.com/en-us/instruction/monopoly-deal-card-game",
+    "title": "Monopoly Deal Card Game official instructions (Hasbro)",
+    "source": "publisher",
+    "verified": true
+   },
+   "filesPage": "https://boardgamegeek.com/boardgame/40398/monopoly-deal-card-game/files",
+   "errata": [],
+   "guides": [],
+   "rulesForum": null,
+   "variantsForum": null
+  },
+  "houseRules": [],
+  "rulesMistakes": [],
+  "video": {
+   "youtubeId": "Gc0XrTjmCV8",
+   "url": "https://www.youtube.com/watch?v=Gc0XrTjmCV8",
+   "title": "How to Play Monopoly Deal",
+   "channel": "Triple S Games",
+   "channelUrl": "https://www.youtube.com/@TripleSGames",
+   "durationSec": 217,
+   "channelType": "other",
+   "listedOnBGG": false,
+   "verified": true,
+   "titleMatchesGame": true,
+   "kind": "how-to-play"
+  },
+  "videoMissingReason": null,
+  "isExpansion": false,
+  "expansions": [],
+  "relatedOwnedIds": [],
+  "expansionCount": 0,
+  "maxPlayersWithExpansions": 5
+ },
+ {
   "bggId": 260942,
   "bggUrl": "https://boardgamegeek.com/boardgame/260942/monopoly-fortnite",
   "name": "Monopoly: Fortnite",
@@ -10728,6 +10883,90 @@
   "relatedOwnedIds": [],
   "expansionCount": 0,
   "maxPlayersWithExpansions": 2
+ },
+ {
+  "bggId": 440540,
+  "bggUrl": "https://boardgamegeek.com/boardgame/440540/take-time",
+  "name": "Take Time",
+  "bggName": "Take Time",
+  "edition": null,
+  "year": 2025,
+  "image": {
+   "local": "img/440540.jpg",
+   "remote": "https://cf.geekdo-images.com/h6Bg4PZkapMB-fYfugoBrw__itemrep/img/ii1q3jq2kviBNqQYMqm6x8dl2ko=/fit-in/246x300/filters:strip_icc()/pic8751380.png",
+   "thumb": "https://cf.geekdo-images.com/h6Bg4PZkapMB-fYfugoBrw__small/img/VZJFm572UpCvVpityT6iywOmlQU=/fit-in/200x150/filters:strip_icc()/pic8751380.png"
+  },
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "bestPlayers": "3-4",
+  "recommendedPlayers": "2-4",
+  "playerPollVotes": 151,
+  "minPlayTime": 30,
+  "maxPlayTime": 30,
+  "minAge": 10,
+  "communityAge": "10+",
+  "weight": 1.79,
+  "weightVotes": 154,
+  "bggRating": 7.72,
+  "bggRank": 457,
+  "categories": [
+   "Card Game",
+   "Puzzle"
+  ],
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Deduction",
+   "Scenario / Mission / Campaign Game"
+  ],
+  "designers": [
+   "Alexi Piovesan",
+   "Julien Prothière"
+  ],
+  "publisher": "Libellud",
+  "shortDescription": "A cooperative card game with limited communication. Players secretly place numbered cards around a clock and try to meet each level's conditions together.",
+  "publisherSite": {
+   "url": "https://www.libellud.com/en/our-games/take-time/",
+   "title": "Take Time official page",
+   "source": "bgg_listed",
+   "verified": null,
+   "note": "Listed on BGG; not checked."
+  },
+  "links": {
+   "manual": {
+    "url": "https://www.libellud.com/en/resources/take-time/",
+    "title": "Take Time rules resources (Libellud)",
+    "source": "publisher",
+    "verified": false,
+    "note": "Libellud's resources page for Take Time lists the rules booklet. Publisher site blocked our automated check (HTTP 403); link not confirmed."
+   },
+   "filesPage": "https://boardgamegeek.com/boardgame/440540/take-time/files",
+   "errata": [],
+   "guides": [],
+   "rulesForum": null,
+   "variantsForum": null
+  },
+  "houseRules": [],
+  "rulesMistakes": [],
+  "video": {
+   "youtubeId": "esC4r5IDgxI",
+   "url": "https://www.youtube.com/watch?v=esC4r5IDgxI",
+   "title": "Take Time - How to Play. Complete, Concise, Clear Board Game Tutorial (Skip the Rulebook)",
+   "channel": "Meeple University",
+   "channelUrl": "https://www.youtube.com/@MeepleUniversity",
+   "durationSec": 698,
+   "channelType": "preferred",
+   "listedOnBGG": false,
+   "verified": true,
+   "titleMatchesGame": true,
+   "kind": "how-to-play"
+  },
+  "videoMissingReason": null,
+  "isExpansion": false,
+  "expansions": [],
+  "relatedOwnedIds": [],
+  "expansionCount": 0,
+  "maxPlayersWithExpansions": 4
  },
  {
   "bggId": 345266,
